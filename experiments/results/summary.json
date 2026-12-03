@@ -1,0 +1,30 @@
+{
+  "dataset": "UCI Adult (Census Income), complete cases",
+  "n_complete_cases": 30162,
+  "n_train_per_run": 3000,
+  "n_test_per_run": 5000,
+  "masked_variables": [
+    "age",
+    "education_num",
+    "hours_per_week"
+  ],
+  "rates": [
+    0.1,
+    0.3,
+    0.5
+  ],
+  "replications_per_cell": 30,
+  "methods": [
+    "complete_case",
+    "iterative",
+    "knn",
+    "mean",
+    "median",
+    "multiple_imputation"
+  ],
+  "realized_missing_rate_mean": {
+    "MAR": 0.3002,
+    "MCAR": 0.2993,
+    "MNAR": 0.2993
+  }
+}
